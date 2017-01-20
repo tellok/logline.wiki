@@ -1,9 +1,9 @@
-# 如何上传日志
+# How to upload logs
 
-由于日志上传的特性已从v1.0.1中被移除，因此你需要自己根据自身业务特点实现上传，你可以使用`Logline.getAll`方法获得所有的日志。
+As log upload ability is removed since v1.0.1中, you have to implement your own upload procedure according to your own product. you can use `Logline.getAll` to fetch all the logs。
 
 ``` javascript
 Logline.getAll(function(logs) {
-    // 在这里实现你自己业务的上传逻辑
+    // implement your own procedure here
 });
 ```
